@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #08080f;
+  --foreground: #ece9f5;
+  --surface: #111120;
+  --surface-raised: #15162a;
+  --border: #272840;
+  --muted: #8d8aa8;
+  --primary: #8b7cf6;
+  --primary-soft: #a99df8;
+  --real: #34d399;
+  --fake: #fb7185;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-real: var(--real);
+  --color-fake: var(--fake);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-image:
+    radial-gradient(60rem 30rem at 15% -10%, rgba(139, 124, 246, 0.16), transparent),
+    radial-gradient(40rem 24rem at 100% 0%, rgba(52, 211, 153, 0.08), transparent);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-feature-settings: "ss01" on;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: rgba(139, 124, 246, 0.35);
+}

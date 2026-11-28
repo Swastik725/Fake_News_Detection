@@ -1,0 +1,23 @@
+{
+  "model": "bilstm_attention",
+  "test_articles": 8117,
+  "accuracy": 0.9837378341751879,
+  "precision": 0.9938895417156287,
+  "recall": 0.9755478662053056,
+  "f1": 0.9846332945285216,
+  "roc_auc": 0.9988725810416242,
+  "confusion_matrix": [
+    [
+      3756,
+      26
+    ],
+    [
+      106,
+      4229
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "fake(0)",
+    "real(1)"
+  ]
+}

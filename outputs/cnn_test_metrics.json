@@ -1,0 +1,23 @@
+{
+  "model": "cnn",
+  "test_articles": 8117,
+  "accuracy": 0.9811506714303314,
+  "precision": 0.9851508120649652,
+  "recall": 0.9794694348327566,
+  "f1": 0.9823019086176981,
+  "roc_auc": 0.9988164967669964,
+  "confusion_matrix": [
+    [
+      3718,
+      64
+    ],
+    [
+      89,
+      4246
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "fake(0)",
+    "real(1)"
+  ]
+}

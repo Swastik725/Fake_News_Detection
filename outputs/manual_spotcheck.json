@@ -1,0 +1,82 @@
+[
+  {
+    "title": " Rachel Maddow Just Exposed The Worst Case Of Sleazy The GOP Has Pulle",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 216.8
+  },
+  {
+    "title": "Kuwait's emir leaves hospital after successful medical tests: agency",
+    "true_label": "REAL",
+    "pred_label": "REAL",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 7.1
+  },
+  {
+    "title": "destruction of us abrams tank mosul offensive good for general dynamic",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 0.9857,
+    "correct": true,
+    "latency_ms": 3.6
+  },
+  {
+    "title": " Fox News FIRES Longtime Executive For Making Racist Remarks To Black ",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 10.8
+  },
+  {
+    "title": "Indonesia condemns U.S. decision to recognize Jerusalem as Israeli cap",
+    "true_label": "REAL",
+    "pred_label": "REAL",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 7.3
+  },
+  {
+    "title": "BREAKING: KEY PERSON In Clinton Scandal Emerges\u2026The \u201cMiddle\u201d Man [Vide",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 0.9999,
+    "correct": true,
+    "latency_ms": 11.9
+  },
+  {
+    "title": " Donald Trump Responds To Mockery Over Fake Swedish Attack \u2013 Prepare T",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 15.2
+  },
+  {
+    "title": "Russian envoy to U.S. to inspect San Francisco consulate: RIA",
+    "true_label": "REAL",
+    "pred_label": "REAL",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 5.3
+  },
+  {
+    "title": " 21 Hilarious Memes Of The Bundy/Oregon Standoff (IMAGES)",
+    "true_label": "FAKE",
+    "pred_label": "FAKE",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 14.6
+  },
+  {
+    "title": "Islamic State claims responsibility for suicide attacks in southern Ir",
+    "true_label": "REAL",
+    "pred_label": "REAL",
+    "confidence": 1.0,
+    "correct": true,
+    "latency_ms": 3.1
+  }
+]
