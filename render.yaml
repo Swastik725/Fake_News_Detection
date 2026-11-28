@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: prism-api
+    runtime: docker
+    repo: https://github.com/Swastik725/Fake_News_Detection
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11
